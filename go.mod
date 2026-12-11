@@ -19,7 +19,7 @@ require (
 	github.com/katallaxie/htmx v0.5.9
 	github.com/katallaxie/pkg v0.7.11
 	github.com/spf13/pflag v1.1.0
-	github.com/valyala/fasthttp v1.81.0
+	github.com/valyala/fasthttp v1.82.0
 	github.com/zeiss/fiber-htmx/v3 v3.0.0-20261107213022-799f65de4bc4
 	github.com/zeiss/fiber-reload/v3 v3.0.0-20261123040607-a3141b1d8bdb
 	github.com/zeiss/fiber-slogx v0.0.0-20261114042312-5995fabcc7e0
@@ -378,7 +378,7 @@ require (
 	github.com/moby/moby/client v0.5.1 // indirect
 	github.com/moby/term v0.5.2 // indirect
 	github.com/modelcontextprotocol/registry v1.8.9 // indirect
-	github.com/molecule-man/go-brrr v1.3.1 // indirect
+	github.com/molecule-man/go-brrr v1.3.2-0.20261101111244-7f3bd1ff320b // indirect
 	github.com/moricho/tparallel v0.3.2 // indirect
 	github.com/mr-tron/base58 v1.2.0 // indirect
 	github.com/muesli/cancelreader v0.2.2 // indirect
