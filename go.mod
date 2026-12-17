@@ -19,7 +19,7 @@ require (
 	github.com/katallaxie/htmx v0.5.9
 	github.com/katallaxie/pkg v0.7.11
 	github.com/spf13/pflag v1.1.0
-	github.com/valyala/fasthttp v1.82.0
+	github.com/valyala/fasthttp v1.83.0
 	github.com/zeiss/fiber-htmx/v3 v3.0.0-20261107213022-799f65de4bc4
 	github.com/zeiss/fiber-reload/v3 v3.0.0-20261123040607-a3141b1d8bdb
 	github.com/zeiss/fiber-slogx v0.0.0-20261114042312-5995fabcc7e0
@@ -525,7 +525,7 @@ require (
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	go.yaml.in/yaml/v4 v4.0.0 // indirect
 	gocloud.dev v0.49.0 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e // indirect
 	golang.org/x/exp/typeparams v0.0.0-20260820142414-ca536658362e // indirect
 	golang.org/x/mod v0.43.0 // indirect
